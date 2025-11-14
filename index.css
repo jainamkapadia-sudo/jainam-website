@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background-color: #0d0d0d;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  color: #fff;
+}
+
+#main-div {
+  background-color: #1a1a1a;
+  width: 80%;
+  margin-top: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.3);
+  padding-bottom: 40px;
+}
+
+#intro-div {
+  text-align: center;
+  padding-top: 40px;
+}
+
+#name {
+  color: #ff3b3b;
+  font-size: 3rem;
+  font-weight: 600;
+  text-shadow: 0 0 10px #ff0000, 0 0 20px #b30000;
+}
+
+.divider {
+  border: none;
+  height: 3px;
+  width: 80%;
+  background-color: #ff1a1a;
+  margin: 20px auto;
+  border-radius: 2px;
+}
+
+#about-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 20px 60px;
+  flex-wrap: wrap;
+}
+
+#portrait {
+  width: 250px;
+  height: 250px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 3px solid #ff3b3b;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+}
+
+#about-text {
+  max-width: 600px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #f2f2f2;
+}
+
+#work-div {
+  text-align: center;
+  margin-top: 30px;
+}
+
+#work-div h2 {
+  color: #ff3b3b;
+  margin-bottom: 20px;
+}
+
+#work-images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+#work-images img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #ff3b3b;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.4);
+}
+
+
+
